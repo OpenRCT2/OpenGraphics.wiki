@@ -1,5 +1,3 @@
-# Building a Ride
-
 ## Blend file
 
 Start by opening up `templatevehicle.blend` (in the `templates` folder) in Blender. Use `Save As` to make a copy of this template file to the appropriate folder as described below:
