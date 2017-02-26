@@ -8,7 +8,9 @@ Start by opening up `templatevehicle.blend` (in the `templates` folder) in Blend
 
 ### Folder Structure
 
-All rides are kept within the `rides` folder. Each subfolder in here is the name of the track type of the ride (e.g. `GoKarts`). Inside those folders are the name of the .DAT file for each vehicle of that track type (e.g. `KART1`). A single `.blend` file within this folder should be named the same as the folder. The full path should be, for example `<OpenGraphics Folder>/rides/GoKarts/KART1/KART1.blend`.
+All rides are kept within the `rides` folder. Each subfolder in here is the name of the track type of the ride (e.g. `GoKarts`). Inside those folders are the name of the .DAT file for each vehicle of that track type (e.g. `KART1`). A single `.blend` file within this folder should be named the same as the folder. The full path should be, for example:
+
+`<OpenGraphics Folder>/rides/GoKarts/KART1/KART1.blend`.
 
 ## Create the ride vehicle(s)
 
