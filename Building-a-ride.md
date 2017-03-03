@@ -14,7 +14,7 @@ All rides are kept within the `rides` folder. Each subfolder in here is the name
 
 ## Create the ride vehicle(s)
 
-Model your ride vehicle (or vehicles, for a multi-care train). Please please please use references. Refer to the original files (use Buggy's RideMaker or Trigger's Content Browser to extract them), and try to use real-life pictures as well. When coloring your model, it's generally good stick to solid colors, and, in general, avoid using textures; instead, apply different materials to different faces of your model. For parts of your model that should be remap-able, use the included `Remap [1-3]` materials.
+Model your ride vehicle (or vehicles, for a multi-care train). Please please please use references. Refer to the original files (use Buggy's RideMaker or Trigger's Content Browser to extract them), and try to use real-life pictures as well. When coloring your model, it's generally good stick to solid colors, and, in general, avoid using textures; instead, apply different materials to different faces of your model. For parts of your model that should be remap-able, use the included `Remap [1-3]` materials. You will notice that they are Green, Red, and Blue; don't worry, they will be mapped to the remap palette when rendering.
 
 For proper rendering, you **must** set the `Pass Index` for any non-remap-able materials to `2`. Remap-able materials should be set to `1`. Any materials which are left at a Pass Index of `0` will be masked out (transparent), which is sometimes useful.
 
