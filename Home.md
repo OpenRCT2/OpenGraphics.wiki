@@ -1,1 +1,12 @@
-Welcome to the OpenRCT2-OpenGraphics wiki!
+Welcome to the OpenGraphics wiki! On this wiki, you will find information about the project, experiments, and processes.
+
+## Roadmap
+1. Document current pipeline efforts.
+2. Discuss the best approach for an official pipeline.
+3. Develop a pipeline for asset creation and sprite rendering.
+4. Allow OpenRCT2 to load a replacement graphics pack.
+5. Replace all the G1.dat assets (the minimum required assets to start the game).
+6. Replace the base game rides and scenery graphics.
+7. To be discussed...
+
+We're currently at the very first stage, and the roadmap is subject to changes.
