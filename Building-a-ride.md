@@ -1,3 +1,5 @@
+**The process described on this page is outdated and will change in the future as we're currently discussing the pipeline. Consider contributing by creating 3D models without the template until we've updated the pipeline. If you have experience with 3D game asset creation, Blender plugins and/or 3D rendering then consider contributing to our [discussions](https://github.com/OpenRCT2/OpenGraphics/issues).**
+
 ## Choose a ride
 
 First, you'll obviously need to choose a ride to replace. Check the `TrackRides` tab on the [ObjData spreadsheet](https://drive.google.com/open?id=1ljVeYxp8ijj5z4VuSa6Xo1-_p3wACdQCRudkvkLGApc). Find a ride that is still `To do` and mark it as `WIP`, and leave a note saying who's working on it. It's preferred that original `RCT2` rides are worked on first, and ones from the expansions (`WW` and `TT`) be worked on once all original rides are completed.
