@@ -10,3 +10,10 @@ Welcome to the OpenGraphics wiki! On this wiki, you will find information about 
 7. To be discussed...
 
 We're currently at the very first stage, and the roadmap is subject to changes.
+
+## Format Information
+
+We currently have some initial documentation for the new JSON format used for objects, and for the JSON format used for the sprite compiler (i.e. for compiling our own Gx.DAT file)
+
+* [JSON Object Description](OpenRCT2-JSON-Objects)
+* [JSON Sprite File (G*.DAT) Description](OpenRCT2-JSON-Sprite-File)

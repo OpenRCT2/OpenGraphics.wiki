@@ -1,0 +1,25 @@
+Park Entrance Object Properties
+===============================
+
+.. contents::
+
+Properties
+------------
+
+scrollingMode : ``integer`` : *required*
+    Scrolling mode of the sign
+
+textHeight : ``integer`` : *required*
+    Height of the sign text
+
+Example
+-------
+
+``rct2.park_entrance.pkemm`` (Park Entrance Gates)
+
+.. code:: json
+
+    "properties": {
+        "scrollingMode": 32,
+        "textHeight": 36
+    }

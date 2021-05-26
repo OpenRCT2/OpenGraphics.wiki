@@ -1,0 +1,32 @@
+Footpath Banner Object Properties
+=================================
+
+.. contents::
+
+Properties
+----------
+
+scrollingMode : ``integer``
+	Scrolling mode of the sign
+
+price : ``integer``
+	The cost of building this object.
+
+hasPrimaryColour : ``boolean``
+	True for objects that have at least one remappable colors.
+
+sceneryGroup : ``string``
+	OpenRCT2 ``id`` of the primary scenery group this object should be included in.
+
+Example
+-------
+
+``rct2.footpath_banner.bn1`` (Sign)
+
+.. code:: json
+
+	"properties": {
+        "scrollingMode": 17,
+        "price": 250,
+        "hasPrimaryColour": true
+    }
