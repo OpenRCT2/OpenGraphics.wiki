@@ -37,7 +37,7 @@ Excerpt from ``sprites.json``, used to build ``g2.dat``
 .. code:: json
 
     [
-        [...]
+        ...
         {
             "path": "font/cyrillic/U1084-tiny.png",
             "y_offset": 1,
@@ -50,7 +50,7 @@ Excerpt from ``sprites.json``, used to build ``g2.dat``
             "palette": "keep",
             "forceBmp": true
         },
-        [...]
+        ...
         {
             "path": "track/rmc/small_turn_left_bank_to_gentle_up_2_1.png",
             "x_offset": -28,
@@ -63,5 +63,5 @@ Excerpt from ``sprites.json``, used to build ``g2.dat``
             "y_offset": -39,
             "palette": "keep"
         }
-        [...]
+        ...
     ]
