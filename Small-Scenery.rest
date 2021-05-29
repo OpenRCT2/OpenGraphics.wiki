@@ -35,9 +35,6 @@ canWither : ``boolean``
 canBeWatered : ``boolean``
     This is used in conjunction with ``canWither`` (again, intended for flower gardens). If true, staff members (who are told to water plants) will water this object. The aging/withering process will be reset whenever this happens. It will also be reset whenever it precipitates, unless it is blocked above by an object with ``SMALL_SCENERY_FLAG_VOFFSET_CENTRE`` set (i.e, full tiles).
 
-hasOverlayImage : ``boolean``
-    If true, this object has an additional foreground image that is drawn over it when previewing. This is used for certain animated objects that may use a separate set of images on top of a static base. This uses the second set of 4 angles added after the first, and draws them on top when previewing.
-
 hasGlass : ``boolean``
     True for objects that have glass elements. Requires a second set of 4 angles for the glass itself. These images are just a mask and should be a flat color.
 
@@ -72,9 +69,9 @@ sceneryGroup : ``string``
     OpenRCT2 ``id`` of the primary scenery group this object should be included in.
 
 shape : ``enum (of string)``
-    The shape of this object. Only need to set this if it is not a pure quarter tile. Add "+D" if it is diagonal (if it is just diagonal, and not 3/4 or full, put "1/4+D".
+    The shape of this object. Only need to set this if it is not a pure quarter tile.
 
-    Must be one of: ``"2/4"``, ``"3/4"``, ``"4/4"``, ``"3/4+D"``, ``"4/4+D"``, ``"1/4+D"``,
+    Must be one of: ``"1/4"`` (1/4 tile, default if not set), ``"2/4"`` (1/2 tile), ``"3/4+D"`` (3/4 tile), ``"4/4"`` (full tile), ``"4/4+D"`` (diagonal tile), ``"1/4+D"`` ("diagonal" 1/4 tile, but functions identically to regular 1/4 tile).
 
 Additional Properties for Animated Scenery
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -109,6 +106,10 @@ SMALL_SCENERY_FLAG_VISIBLE_WHEN_ZOOMED : ``boolean``
 
 SMALL_SCENERY_FLAG17 : ``boolean``
     This is only used for animated objects that use the normal animation mode (i.e., with ``frameOffsets``), and do not have ``SMALL_SCENERY_FLAG_VISIBLE_WHEN_ZOOMED`` set. Normally, the images for these objects contain _only_ the animation frames. This would mean that the first frame is always drawn (even when zoomed out, and for previewing), and then the animation is drawn on top of that. This would cause problems for some objects if that first frame isn't always completely covered. If this flag is true, this object instead has the first four images separated out as a base set of images, and the animation frames only start after that (just like objects with ``SMALL_SCENERY_FLAG_VISIBLE_WHEN_ZOOMED`` set). The only objects in the game that have this flag use blank images as the first four, and also have ``hasOverlay`` set so that the first frame of animation is still used for previewing (this also means that they disappear entirely when zoomed out, so I'm not sure why they don't just use ``SMALL_SCENERY_FLAG_VISIBLE_WHEN_ZOOMED`` instead. I guess Chris Sawyer _really_ _really_ did not want them animating when zoomed out, and didn't care/notice the consequences). In the end, this flag is probably not useful. It basically replicates ``SMALL_SCENERY_FLAG_FOUNTAIN_SPRAY_1``, but you can set a custom frame sequence.
+
+
+hasOverlayImage : ``boolean``
+    If true, this object has an additional foreground image that is drawn over it when previewing. This is used for certain animated objects that may use a separate set of images on top of a static base. This uses the second set of 4 angles added after the first, and draws them on top when previewing.
 
 SMALL_SCENERY_FLAG_COG : ``boolean``
     True for frame-offset-animated objects whose animations should be synchronized across the entire map. Normally, the timing of these animations are offset depending on the tile the object is on, but this flag disables that behavior so the animations always play in-sync.
