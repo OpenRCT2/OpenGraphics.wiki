@@ -3,6 +3,13 @@ Footpath Banner Object Properties
 
 .. contents::
 
+Images
+------
+
+The images for these are split into the part that is rendered behind guests walking under it and then the part rendered in front of guests.
+
+Eight images, starting facing front-right and rotating clockwise (for each angle, it's the "behind" image and then the "in front" image)
+
 Properties
 ----------
 
