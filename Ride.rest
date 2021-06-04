@@ -146,7 +146,9 @@ sells : ``array`` : *required*
 
 
 disablePainting : ``boolean``
-    Flagged if the ride does not support recolouring
+    For ``food_stall``, ``drink_stall``, ``shop``, and ``information_kiosk``,  true if the stall does not support recoloring.
+
+    The other stall stall types (``toilets``, ``cash_machine``, and ``first_aid``) never support recoloring.
 
 Example
 ~~~~~~~
