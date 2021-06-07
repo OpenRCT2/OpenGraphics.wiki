@@ -187,7 +187,7 @@ Properties
 ~~~~~~~~~~
 
 buildMenuPriority : ``integer``
-    For rides that do not list their subtypes separately, this number describes the priority order for which subtype should show for the generic ride type in the build menu. Of all the subtypes that are available and researched, whichever has the highest buildMenuPriority will show as representative of the generic ride type.
+    Except for rides that list their "subtypes" separately, this number describes the priority order for which subtype should show for the generic ride type in the build menu. Of all the subtypes that are available and researched, whichever has the highest buildMenuPriority will show as representative of the generic ride type.
 
 maxHeight : ``integer``
     Maximum height of the ride (if not set, or set to 0, uses the hardcoded value for the ridetype)
@@ -203,7 +203,7 @@ rotationMode : ``enum (of integer)``
     Must be one of: ``0``, ``1``, ``2``,
 
 ratingMultipler : ``object``
-    Additional rating multiplier(s) for this specific ride subtype (this is separate from the rating multipliers that are hardcoded for each ride type)
+    Additional rating multiplier(s) for this specific ride subtype (this is on top of the rating multipliers that are hardcoded for each ride type)
 
     excitement : ``integer``
 
