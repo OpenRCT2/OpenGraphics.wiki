@@ -255,7 +255,7 @@ noBanking : ``boolean``
     Flagged if the ride does not support banking
 
 playDepartSound : ``boolean``
-    Flagged if the ride plays a departure sound when departing the station. depending on sound_range setting, plays Tram or Train departing sound.
+    Flagged if the ride plays a departure sound when departing the station. depending on ``soundRange``, plays Tram or Train departing sound.
 
 playSplashSound : ``boolean``
     Flagged if the ride should play a splashing sound on down to flat elements
@@ -344,22 +344,24 @@ Properties
 **********
 
 rotationFrameMask : ``integer``
-    A bitmask indicating which rotation frames this car has, for rendering spinning car in the UI?
+    A bitmask indicating which rotation frames this car has, for rendering spinning car in the UI
 
     **Example:** 
 
     .. code:: json
 
-        "rotationFrameMask": 31			
+        "rotationFrameMask": 31
 
 spacing : ``integer``
-    The space taken up by this car (I have no idea what the units are tbh)
+    The space taken up by this car.
+
+    For reference, one tile is 262144 (2^18)
 
     **Example:** 
 
     .. code:: json
 
-        "spacing": 146000			
+        "spacing": 146000
 
 mass : ``integer``
     Mass of this car
@@ -368,76 +370,137 @@ mass : ``integer``
 
     .. code:: json
 
-        "mass": 650			
+        "mass": 650
 
 tabOffset : ``integer``
     If used, adds a vertical offset to this car when rendered in the UI
 
 numSeats : ``integer``
-    Number of seats that this car holds		
+    Number of seats that this car hold
 
 seatsInPairs : ``boolean``
-    If set, indicates that guests sit in this car in pairs
+    If set, indicates that guests sit in this car in pairs. Any car that seats more than one rider (and has riders visible) has to have this set if it uses the default visual mode (i.e. most of them).
 
 spriteWidth : ``integer``
-    For manually entering the sprite width for this car. This is only used if VEHICLE_ENTRY_FLAG_10 is set, which seems to only be for non-tracked-rides (?), otherwide this value is calculated.
+    For manually entering the sprite width for this car. This is only used if ``recalculateSpriteBounds`` is set, which seems to only be for non-tracked-rides (?), otherwise this value is calculated.
 
 spriteHeightNegative : ``integer``
-    For manually entering the sprite height below the origin for this car. This is only used if VEHICLE_ENTRY_FLAG_10 is set, which seems to only be for non-tracked-rides (?), otherwide this value is calculated.
+    For manually entering the sprite height below the origin for this car. This is only used if ``recalculateSpriteBounds`` is set, which seems to only be for non-tracked-rides (?), otherwise this value is calculated.
 
 spriteHeightPositive : ``integer``
-    For manually entering the sprite height above the origin for this car. This is only used if VEHICLE_ENTRY_FLAG_10 is set, which seems to only be for non-tracked-rides (?), otherwide this value is calculated.
+    For manually entering the sprite height above the origin for this car. This is only used if ``recalculateSpriteBounds`` is set, which seems to only be for non-tracked-rides (?), otherwise this value is calculated.
 
 animation : ``integer``
     Indicates a special animation mode to use for this car.  
 
-    1: Miniature Railway  
-    2: Swan boats  
-    3: Canoes  
-    4: Row boats  
-    5: Water tricycles  
-    6: Observation tower  
-    7: Helicars  
-    8: Monorail cycles  
-    9: Multidimensional Coaster
+    - 0: None
+    - 1: Miniature Railway
+    - 2: Swan boats
+    - 3: Canoes
+    - 4: Row boats
+    - 5: Water tricycles
+    - 6: Observation tower
+    - 7: Helicars
+    - 8: Monorail cycles
+    - 9: Multidimensional Coaster
 
 baseNumFrames : ``integer``
-    The number of frames (angles) of rotation when this car is flat. This number is always calculated now so it shouldn't be specified
+    The number of frames (angles) of rotation when this car is flat. This number is always calculated by OpenRCT2 so this field is deprecated.
 
 numImages : ``integer``
-    The total number of sprites for this car. This number is always calculated now so it shouldn't be specified
+    The total number of sprites for this car. This number is always calculated by OpenRCT2 so this field is deprecated.
 
-numSeatRows : ``integer``		
+numSeatRows : ``integer``
+    The number of separate rider images for this car. For the default visual mode, this is equal to half the number of seats (or 1, if this car only holds one rider, or the default of 0, if riders are not visible).
 
 spinningInertia : ``integer``
+    For spinning vehicles, this is their inertia for spinning (higher numbers mean the spin is more stable, and changes speed less).
 
 spinningFriction : ``integer``
+    For spinning vehicles, this is friction that should slow down their spin over time.
+
+    Technically, because of simplistic code, this is only true for leftward spinning, and rightward spins will actually speed up over time.
 
 frictionSoundId : ``integer``
-    **Example:** 
+    One of the following (defaults to 255):
 
-    .. code:: json
-
-        "frictionSoundId": 57			
+    - 0: Lift
+    - 1: Wood Classic Friction
+    - 2: Classic Friction
+    - 21: Go Kart Engine
+    - 31: Train Friction
+    - 32: Water
+    - 54: Wood Friction
+    - 57: BM Friction
+    - 255: None
 
 logFlumeReverserVehicleType : ``integer``
-    **Example:** 
-
-    .. code:: json
-
-        "logFlumeReverserVehicleType": 0			
+    For rides with reverser elements, this is the index of the car to turn into after going through a reverser element. Defaults to 0.			
 
 soundRange : ``integer``
+    Selects the type of sound that's regularly played for this car. One of the following (defaults to 255):
+
+    - 0: Screams 0
+    - 1: Screams 1
+    - 2: Screams 2
+    - 3: Whistle
+    - 4: Bell
+    - 255: None
 
 doubleSoundFrequency : ``integer``
+    If set to 1, sound frequency is doubled (relative to velocity). Used for go-karts.
 
 poweredAcceleration : ``integer``
+    For powered rides, the amount of powered acceleration
 
 poweredMaxSpeed : ``integer``
+    For powered rides, the maximum powered speed
 
 carVisual : ``integer``
+    Specifies the visual drawing mode of the car. Must be one of:
+
+    - 0: **Default:** Draws this car by choosing a sprite based on the car angle.
+
+    - 1: **Flat or Car Ride:** Don't draw this car.
+      
+      For flat rides, this means they won't be drawn as a "vehicle" on a track, and drawing will depend on the ride type, as part of the structure of the ride.
+      
+      For car rides and similar rides, they may have an extra car at the front and back that shouldn't be drawn, so those cars have this visual mode.
+
+    - 2: **Launched Freefall:** First sprite is the full car, then sprites are split into front and back, for a 4-frame animation of restraints opening. Followed are the rider pairs, nominally from right to left, for a *three* frame restraint opening animation.
+
+    - 3: **Observation Tower:** An eight frame animation rotating clockwise 45 degrees. Then the same, with each frame split into back and then front. Then three frames of the doors opening, each split the same way, and then repeated with the doors facing right. No peep images.
+
+    - 4: **River Rapids:** 8-frames of the boat spinning 90 degrees. The same for a half-gentle slope, tilted SW, NW, NE, SE, and then those 4 again at a full gentle slope. The rider images are the same sequence, repeated separately for each seat pair in the boat (nominally in the order NW, NE, SE, SW)
+
+    - 5: **Mini Golf (Player):** Each frame is four angles, facing NE and then clockwise. 0-5 are a walk cycle. 6-8 are a right-handed swing animation. 9-11 are a right-handed "backswing". 12-15 are an animation of bending down (to pick up, put down, etc. This will be played in both directions). 16-30 are a "jumping for joy" animation. 31-36 are mirrored versions of 6-11 (literally mirrored, meaning left-handed and facing SW too).
+
+    - 6: **Mini Golf (Ball)**, "Just a single sprite of the ball.
+
+    - 7: **Reverser:** Same as default, but internally its position is calculated as the midpoint of the front and rear cars (these are the separate wheel bogies for the reverser coaster car).
+
+    - 8: **Splash Boats/Water Coaster:** The actual splash for the Splash Boats/Water Coaster is a separate car? The splash graphics are hardcoded in G1.dat so this car has no separate images in the object. Not sure I fully understand this one.
+
+    - 9: **Roto-Drop:** 4 frames of rotation (clockwise by one seat, or 22.5deg). Then repeated for the back and then for the front. Then "4" frames of restraints opening (it's really only 3 frames, and then a blank image), for the back, and then for the front. Peep images are a 64-frame rotation (clockwise) of a single peep, then restraint opening animation for every seat (it's a blank image and *then* 3 animation frames this time. (Peep images start from the NE-most seat and continue clockwise. The game doesn't actually render the last/rear 16 positions (or 4 seats), so maybe images can actually be blank?
+
+    - 15: **Virginia Reel**, "Same as River Rapids, except each seat image has only one rider.
+
+    - 16: **Submarine:** Each frame is split into "above the water" and "below the water ". A 32-frame rotation starting NE and going 360deg clockwise, then 3 frames of it coming out of the water (split into 4 angles--NE,SE,SW,NW--and then split into above and below). No rider images.
 
 effectVisual : ``integer``
+    Selects the type of splash effect to use for this car (splash images are in G1.DAT).  carVisual must be default/reverser or river rapids. Must be one of the following:
+
+    - 1: No effect
+
+    - 10: Splash 1
+
+    - 11: Splash 2
+
+    - 12: Splash 3
+
+    - 13: Splash 4
+
+    - 14: Splash 5
 
 drawOrder : ``integer``
     **Example:** 
@@ -447,7 +510,7 @@ drawOrder : ``integer``
         "drawOrder": 7			
 
 numVerticalFramesOverride : ``integer``
-    When VEHICLE_ENTRY_FLAG_OVERRIDE_NUM_VERTICAL_FRAMES is set, this value overrides the calculated value
+    When VEHICLE_ENTRY_FLAG_OVERRIDE_NUM_VERTICAL_FRAMES is set, this value overrides the calculated number of "base" vertical frames. This is used for some cars that use multiple base frames, but don't have a special spinning or animation flag that sets the correct number.
 
 loadingPositions : ``array of integer or integer``
     A list of the different loading positions for this car
@@ -513,17 +576,22 @@ frames : ``object``
         If set, this car has sprites for a curved lift-hill
 
 isPoweredRideWithUnrestrictedGravity : ``boolean``
-    Set on powered vehicles that do not slow down when going down a hill
+    Set on powered vehicles that still accelerate due to gravity when going down a hill.
 
 hasNoUpstopWheels : ``boolean``
+    Set on rides that do no have up-stop wheels, and will derail if their negative vertical Gs are too high (on an uncovered track piece).
 
 hasNoUpstopWheelsBobsleigh : ``boolean``
+    Set on rides that do no have up-stop wheels, and will derail if their negative vertical Gs are too high (on an uncovered track piece). Uses a slightly different calculation than the normal setting.
 
 isMiniGolf : ``boolean``
+    Set if this car is a minigolf ball/player (``carVisual`` should then be set as well)
 
 isReverserBogie : ``boolean``
+    Set if this car is a wheel bogie at the front and rear of a reverser vehicle
 
 isReverserPassengerCar : ``boolean``
+    Set if this car is the passenger car of a reverser vehicle
 
 hasInvertedSpriteSet : ``boolean``
     Set on vehicles that support running inverted for extended periods of time, i.e. the Flying, Lay-down and Multi-dimension RCs.
