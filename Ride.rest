@@ -344,13 +344,7 @@ Properties
 **********
 
 rotationFrameMask : ``integer``
-    A bitmask indicating which rotation frames this car has, for rendering spinning car in the UI
-
-    **Example:** 
-
-    .. code:: json
-
-        "rotationFrameMask": 31
+    A bitmask indicating which "rotation" frames to use for rendering spinning car in the UI. For tracked rides, this should be equal to the number of rotation frames minus 1 (so usually 31). If 0, there's no animation.
 
 spacing : ``integer``
     The space taken up by this car.
@@ -503,11 +497,39 @@ effectVisual : ``integer``
     - 14: Splash 5
 
 drawOrder : ``integer``
-    **Example:** 
+    Chooses the bounding box set to use for this car. Only used for default/reverser and submarine visual modes. 
 
-    .. code:: json
+    - 0: Chairlift.
 
-        "drawOrder": 7			
+    - 1: Inverted, compact inverted, inverted impulse
+
+    - 2: Mini suspended, suspended swinging floorless, inverted hairpin, inverted cars for flying/laydown/multi
+
+    - 3: Suspended monorail
+
+    - 4: Suspended swinging
+
+    - 5: Boat hire, giovanola hyper, bobsleigh, giga, railway, monorail, mini, 6-seat wood, reverse freefall, steeplechase, spiral, submarine. Lead car of corkscrew/hyper, giga, looping.
+
+    - 6: Mine train, helicopters, monorail cycles, wood, rowboats, side-friction, wood/steel/spinning wild mouse, car ride, mini. Head car of articulated wood. Main cars of corkscrew/hyper. Upright cars for flying/laydown.
+
+    - 7: Railway coal car. Upright car for multi, bumper boats, vertical drop, bobsleigh trains, dinghy slide, dodgems/flying saucers, ghost train, jet skis, go karts, small monorail cars, mine ride, racing cars, stand up. Main cars for giga, looping.
+
+    - 8: Twister floorless, B&M hypertwister, twister, B&M stand-up, water coaster, articulated wood, air-powered vertical, junior. Zero car for corkscrew, giovanola hyper, car ride, ghost train, helicars, wild mouse, water coaster, splash boats, stand-up, railway, monster trucks.
+
+    - 9: Monster trucks, car ride, log flume, LIM, river rafts, steeplechase.
+
+    - 10: Water coaster, splash boats, trams.
+
+    - 11: Heartline twister.
+
+    - 12: Reverser passenger car.
+
+    - 13: Reverser bogie
+
+    - 14: No objects used this
+
+    - 15: Elevator/Lift		
 
 numVerticalFramesOverride : ``integer``
     When VEHICLE_ENTRY_FLAG_OVERRIDE_NUM_VERTICAL_FRAMES is set, this value overrides the calculated number of "base" vertical frames. This is used for some cars that use multiple base frames, but don't have a special spinning or animation flag that sets the correct number.
