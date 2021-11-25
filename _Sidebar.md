@@ -1,5 +1,4 @@
 * [[Home]]
-    * [Building a ride](Building-a-ride)
     * [[G1.DAT]]
     * [[Terminology]]
     * [To Do List](Todo-List)
