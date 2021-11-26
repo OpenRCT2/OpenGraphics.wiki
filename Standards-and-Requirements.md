@@ -5,11 +5,12 @@ This page attempts to list the current standards and requirements for the OpenGr
 ### Dimensions
 
 - 1 tile in OpenRCT2 is 4 by 4 Blender units in size.
-- [1 OpenRCT2 height unit](https://github.com/OpenRCT2/OpenRCT2/wiki/Sizes-and-angles-in-the-game-world) is ~1.6328 in Blender Units.
+- 1 OpenRCT2 height unit is ~1.6328 in Blender Units.
 - A gentle slope angle is: 22.2052° = atan(0.4082 / 1)
 - A steep slope angle is: 58.5148° = atan(0.4082 * 4 / 1)
 - A **diagonal** gentle slope angle is: 16.1005°
 - A **diagonal** steep slope angle is: 49.1035° = atan(0.4082 * 4 / 1.4142)
+- More information about how the angles and distances relate to each other can be found on the [OpenRC2 wiki](https://github.com/OpenRCT2/OpenRCT2/wiki/Sizes-and-angles-in-the-game-world).
 
 The tile size measurements have been chosen as it is easily divisible and gives a good starting point for scale when used as meters.
 
