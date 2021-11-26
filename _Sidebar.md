@@ -4,7 +4,7 @@
     * [[Terminology]]
     * [To Do List](Todo-List)
 
-* Format Information:
+* Object Format Information:
     * [JSON Object Description](OpenRCT2-JSON-Objects)
         * [Park Entrance](Park-Entrance)
         * [[Deprecated] Footpath](Footpath)
