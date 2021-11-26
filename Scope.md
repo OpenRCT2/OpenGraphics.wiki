@@ -1,6 +1,6 @@
 The scope of OpenGraphics is to replace all the graphics from the original game with graphics made by us.
 
-The original game has tens of thousands of sprites, this page attempts to break down what needs to be done for the replacement project
+The original game has tens of thousands of sprites, this page attempts to break down what this project entails.
 
 ### Replacement Project
 
