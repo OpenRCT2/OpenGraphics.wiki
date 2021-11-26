@@ -6,7 +6,7 @@ The original game has tens of thousands of sprites, this page attempts to break 
 
 | Domain | Number of sprites | Number of objects |
 | --- | --- | --- |
-| G1.DAT, main asset bundle | 29294 |  |
+| [G1.DAT](https://github.com/OpenRCT2/OpenGraphics/wiki/G1.DAT), main asset bundle | 29294 |  |
 | Scenery Objects |  | 513 |
 | Rides and Shops |  | 155 |
 | Path Additions |  | 27 |
