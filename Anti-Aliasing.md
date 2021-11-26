@@ -14,4 +14,4 @@ Simon Foster - [YouTube](https://www.youtube.com/watch?v=p6Fci7NWYUo)
 
 > All I can remember is that I used 3d Studio max for RCT 2. I used the primitive default scanline renderer with – I think – a Box(?) anti aliasing algorithm set very low, something like 1.4 pixels. I also made sure that the objects were set to not anti alias against the background so they had a crisp edge to them.
 
-Simon Foster - Email
+Simon Foster - [Email](https://github.com/OpenRCT2/OpenGraphics/wiki/Simon-Foster-Email)
