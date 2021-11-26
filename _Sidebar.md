@@ -7,6 +7,8 @@
 
 * [[Research]]
     * [[Anti-Aliasing]]
+    * References
+        * [[Simon Foster Email]]
 
 * Object Format Information:
     * [JSON Object Description](OpenRCT2-JSON-Objects)
