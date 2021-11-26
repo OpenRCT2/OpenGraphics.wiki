@@ -6,6 +6,5 @@ In recent years, thanks to many very talented contributors and even Simon Foster
 Some examples that can already be found in OpenRCT2 include:
 - Hybrid and single rail coaster track pieces and ride vehicles
 - Railroad crossings
-- Panda theming scenery group
 
 Pages within this category describe the research that has been done for various areas of interest related to mimicking the RCT2 style.
