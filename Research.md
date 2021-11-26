@@ -4,7 +4,7 @@ Whilst some opted for pixel art to combine existing graphics into new shapes, ot
 In recent years, thanks to many very talented contributors and even Simon Foster (the artist of RCT2) himself, we've come incredibly close to recreating the look of the original RCT2 graphics.
 
 Some examples that can already be found in OpenRCT2 include:
-- Hybrid and single rail coaster track pieces
+- Hybrid and single rail coaster track pieces and ride vehicles
 - Railroad crossings
 - Panda theming scenery group
 
