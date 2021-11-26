@@ -5,6 +5,8 @@
     * [To Do List](Todo-List)
     * [[G1.DAT]]
 
+* [[Research]]
+
 * Object Format Information:
     * [JSON Object Description](OpenRCT2-JSON-Objects)
         * [Park Entrance](Park-Entrance)
