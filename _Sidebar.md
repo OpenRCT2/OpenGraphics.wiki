@@ -1,9 +1,9 @@
 * [[Home]]
     * [[Scope]]
     * [[Standards and Requirements]]
-    * [[G1.DAT]]
     * [[Terminology]]
     * [To Do List](Todo-List)
+    * [[G1.DAT]]
 
 * Object Format Information:
     * [JSON Object Description](OpenRCT2-JSON-Objects)
