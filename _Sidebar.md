@@ -6,6 +6,7 @@
     * [[G1.DAT]]
 
 * [[Research]]
+    * [[Anti-Aliasing]]
 
 * Object Format Information:
     * [JSON Object Description](OpenRCT2-JSON-Objects)
