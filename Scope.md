@@ -10,6 +10,7 @@ The original game has tens of thousands of sprites, this page attempts to break 
 | Scenery Objects |  | 513 |
 | Rides and Shops |  | 155 |
 | Path Additions |  | 27 |
+
 *Excludes expansion pack items
 
 ### OpenRCT2 Official
