@@ -25,6 +25,7 @@ The expansion packs are graphically very inconsistent with the base game. Whilst
 * The column piece does not have enough ambient light, causing the entire left side to be unreadable. The base game rarely lets this happen. Simon Foster used additional filler lights when areas were too dark[1].
 * The angle of the sun on the castle corner is very high compared to the much lower sun angle of the base game graphics. This prevents the shadow from being cut off on the next castle piece.
 
+### References
 
 [1] Simon Foster - https://www.youtube.com/watch?v=p6Fci7NWYUo
 > Use the same lighting rig for all your work. Set up a set of lights for your main light direction but also use filler lights to catch details in the shadows.
