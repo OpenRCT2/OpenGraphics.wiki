@@ -23,7 +23,7 @@ The expansion packs are graphically very inconsistent with the base game. Whilst
 
 * The insect has a black drop shadow. Shadows generally aren't dark enough to turn black in the base game. Additionally, the drop shadow onto an invisible floor limits how the piece can be used in a build.
 * The column piece does not have enough ambient light, causing the entire left side to be unreadable. The base game rarely lets this happen. Simon Foster used additional filler lights when areas were too dark[1].
-* The angle of the sun on the castle corner is very high compared to the much lower sun angle of the base game graphics. This prevents the shadow from being cut off on the next castle piece.
+* The angle of the sun on the castle corner is further towards the camera than in the base game.
 
 ### References
 
