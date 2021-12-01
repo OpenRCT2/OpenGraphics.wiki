@@ -10,7 +10,7 @@ For RCT1 Simon Foster mostly used Lightwave for his renders. One technical limit
 
 _Left: Popcorn stall introduced in RCT1. Right: Chips/fries stall from RCT2._
 
-For RCT2 most objects were made with 3DS Max. In 3DS Max it was possible to render with a transparent background which solved the anti-aliasing fringing issue. Apart from a few exceptions, RCT2 graphics do not have an outline.
+For RCT2 most objects were made with 3DS Max. In 3DS Max it was possible to render with a transparent background which solved the anti-aliasing fringing issue [2]. Apart from a few exceptions, RCT2 graphics do not have an outline.
 
 These exceptions mostly occur for variants of RCT1 objects. It's safe to assume that the files for the original object were opened and rendered with Lightwave to avoid the need for converting them to 3DS Max, and ensuring that the look was the same.
 
