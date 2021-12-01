@@ -8,3 +8,5 @@ Some examples that can already be found in OpenRCT2 include:
 - Railroad crossings
 
 Pages within this category describe the research that has been done for various areas of interest related to mimicking the RCT2 style.
+
+![RctBackground](https://user-images.githubusercontent.com/2348094/144310128-7e18a035-beb7-476b-9df4-2948b3f062f5.PNG)
