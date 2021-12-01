@@ -4,14 +4,25 @@ Anti-aliasing remains somewhat of a mystery. When some of the objects for RCT we
 This dark outline helps to make objects stand out from the background, which can be great for shops, or statues. But less so for wall pieces, which would not be tileable with an outline.
 
 ### Findings
+For RCT1 Simon Foster mostly used Lightwave for his renders. One technical limitation of this software was that it wasn't possible to render without a background. This caused anti-aliasing fringing problems when anti-aliasing was enabled. Simon Foster choose a neutral color that could easily be removed using image editing software and that didn't stand out too much[1]. The result of this is that a lot of objects from RCT1 have an outline.
+
+![image](https://user-images.githubusercontent.com/2348094/144307367-df1b5d39-de6f-468a-8adf-44db226437ef.png)
+
+_Left: Popcorn stall introduced in RCT1. Right: Chips/fries stall from RCT2._
+
+For RCT2 most objects were made with 3DS Max. In 3DS Max it was possible to render with a transparent background which solved the anti-aliasing fringing issue. Apart from a few exceptions, RCT2 graphics do not have an outline.
+
+These exceptions mostly occur for variants of RCT1 objects. It's safe to assume that the files for the original object were opened and rendered with Lightwave to avoid the need for converting them to 3DS Max, and ensuring that the look was the same.
+
+A few examples of where this occurs for objects introduced in RCT2:
+- Plinth (Roman floor) from the Classical/Roman Theming. Originates from the floor of the "Roman Temple" object.
+- Rectangular liquorice from the Giant Candy Theming. Originates from the top of the "Candy Trees" in RCT1.
 
 ### References
 
+[1] Simon Foster - [YouTube](https://www.youtube.com/watch?v=p6Fci7NWYUo)
 > One thing I would say is that I couldn't exclude the background colour from the renders in Lightwave, I found that rendering against black gave me too dark an edge to the images. Rendering against a green or magenta background gave horrible anti aliasing fringing problems. In the end I settled on red 57, green 59, blue 57 for my RGB values. The green 59 was there so that when I magic wanded away the background to transparent, I didn't also lift out any pure grey values of 57/57/57.
 
-Simon Foster - [YouTube](https://www.youtube.com/watch?v=p6Fci7NWYUo)
 
-
+[2] Simon Foster - [Email](https://github.com/OpenRCT2/OpenGraphics/wiki/Simon-Foster-Email)
 > All I can remember is that I used 3d Studio max for RCT 2. I used the primitive default scanline renderer with – I think – a Box(?) anti aliasing algorithm set very low, something like 1.4 pixels. I also made sure that the objects were set to not anti alias against the background so they had a crisp edge to them.
-
-Simon Foster - [Email](https://github.com/OpenRCT2/OpenGraphics/wiki/Simon-Foster-Email)
