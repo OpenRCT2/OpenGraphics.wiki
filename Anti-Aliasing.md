@@ -26,7 +26,7 @@ A few examples of where this occurs for objects introduced in RCT2:
 
 Most track types present in RCT2 were originally available in RCT1. For RCT2 only a handful of track types were added to the game. These track pieces do not show the outline. 
 
-Tracks that were added to RCT2 include:
+Tracks that were added to RCT2 and do not have an outline include:
 - Powered Coaster (Mine Ride)
 - Multi-Dimension Coaster
 - Mini Coaster
