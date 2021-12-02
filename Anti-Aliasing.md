@@ -40,6 +40,8 @@ In addition to that, there're some outliers that were available in RCT1 but do n
 
 ![image](https://user-images.githubusercontent.com/2348094/144498088-c200087f-7674-41b9-a952-3d0d8c1fee9a.png)
 
+About 85% of all the track types in the game have an outline.
+
 ### References
 
 [1] Simon Foster - [YouTube](https://www.youtube.com/watch?v=p6Fci7NWYUo)
