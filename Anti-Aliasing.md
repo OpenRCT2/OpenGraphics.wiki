@@ -48,8 +48,6 @@ Unlike tracks, nearly all vehicles from RCT1 were either completely redone, or r
 
 ![image](https://user-images.githubusercontent.com/2348094/144500833-d83f2016-64e3-45df-bba1-7a55f5538d0b.png)
 
-A result of this is that almost all ride vehicles in RCT2 do not have an outline. Nor did they use anti-aliasing at all. The latter is likely to avoid recolorable areas from mixing to non-recolorable indices.
-
 ### References
 
 [1] Simon Foster - [YouTube](https://www.youtube.com/watch?v=p6Fci7NWYUo)
