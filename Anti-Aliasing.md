@@ -3,7 +3,9 @@ Anti-aliasing remains somewhat of a mystery. When some of the objects for RCT we
 
 This dark outline helps to make objects stand out from the background, which can be great for shops, or statues. But less so for wall pieces, which would not be tileable with an outline.
 
-### Findings
+Overall anti-aliasing helps to make objects easier on the eyes. It does however also cause color fringing which can be problematic for recolourable sections.
+
+### Outline
 For RCT1 Simon Foster mostly used Lightwave for his renders. One technical limitation of this software was that it wasn't possible to render without a background. This caused anti-aliasing fringing problems when anti-aliasing was enabled. Simon Foster choose a neutral color that could easily be removed using image editing software and that didn't stand out too much[1]. The result of this is that a lot of objects from RCT1 have an outline.
 
 ![image](https://user-images.githubusercontent.com/2348094/144307367-df1b5d39-de6f-468a-8adf-44db226437ef.png)
@@ -17,6 +19,26 @@ These exceptions mostly occur for variants of RCT1 objects. It's safe to assume 
 A few examples of where this occurs for objects introduced in RCT2:
 - Plinth (Roman floor) from the Classical/Roman Theming. Originates from the floor of the "Roman Temple" object.
 - Rectangular liquorice from the Giant Candy Theming. Originates from the top of the "Candy Trees" in RCT1.
+
+![image](https://user-images.githubusercontent.com/2348094/144492255-cb99a5d5-eddf-4c03-8f8e-17da64f1566f.png)
+
+## Track
+
+Most track types present in RCT2 were originally available in RCT1. For RCT2 only a handful of track types were added to the game. These track pieces do not show the outline. 
+
+Tracks that were added to RCT2 include:
+- Powered Coaster (Mine Ride)
+- Multi-Dimension Coaster
+- Mini Coaster
+- Giga Coaster
+- Inverted Impulse Coaster
+
+Tracks that got new track pieces maintained their outline. Similarly to new scenery object variants in RCT2 of RCT1 objects.
+
+In addition to that, there're some outliers that were available in RCT1 but do not have an outline:
+- Bobsleigh Coaster: The support structure of the track has an outline, but the channel itself doesn't. This is possibly due to the high detail levels of the channel. The channel is made out of small steel tubes with space in between. Anti-aliasing would have filled that space up and caused the track to not be as see-through as it currently is.
+
+![image](https://user-images.githubusercontent.com/2348094/144498088-c200087f-7674-41b9-a952-3d0d8c1fee9a.png)
 
 ### References
 
