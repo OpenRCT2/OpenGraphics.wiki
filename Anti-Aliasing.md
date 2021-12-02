@@ -42,6 +42,14 @@ In addition to that, there're some outliers that were available in RCT1 but do n
 
 About 85% of all the track types in the game have an outline.
 
+### Vehicles
+
+Unlike tracks, nearly all vehicles from RCT1 were either completely redone, or re-rendered with 3DS Max. This is likely due to an increase in the number of frames used for ride vehicles when going through a rotation.
+
+![image](https://user-images.githubusercontent.com/2348094/144500833-d83f2016-64e3-45df-bba1-7a55f5538d0b.png)
+
+A result of this is that almost all ride vehicles in RCT2 do not have an outline. Nor did they use anti-aliasing at all. The latter is likely to avoid recolorable areas from mixing to non-recolorable indices.
+
 ### References
 
 [1] Simon Foster - [YouTube](https://www.youtube.com/watch?v=p6Fci7NWYUo)
