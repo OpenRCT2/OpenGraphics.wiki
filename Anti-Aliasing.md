@@ -6,7 +6,7 @@ This dark outline helps to make objects stand out from the background, which can
 Overall anti-aliasing helps to make objects easier on the eyes. It does however also cause color fringing which can be problematic for recolourable sections.
 
 ### Outline
-For RCT1 Simon Foster mostly used Lightwave for his renders. One technical limitation of this software was that it wasn't possible to render without a background. This caused anti-aliasing fringing problems when anti-aliasing was enabled. Simon Foster choose a neutral color that could easily be removed using image editing software and that didn't stand out too much[1]. The result of this is that a lot of objects from RCT1 have an outline.
+For RCT1 Simon Foster mostly used Raydream Studio for his renders. One technical limitation of this software was that it wasn't possible to render without a background. This caused anti-aliasing fringing problems when anti-aliasing was enabled. Simon Foster choose a neutral color that could easily be removed using image editing software and that didn't stand out too much[1]. The result of this is that a lot of objects from RCT1 have an outline.
 
 ![image](https://user-images.githubusercontent.com/2348094/144307367-df1b5d39-de6f-468a-8adf-44db226437ef.png)
 
@@ -14,7 +14,7 @@ _Left: Popcorn stall introduced in RCT1. Right: Chips/fries stall from RCT2._
 
 For RCT2 most objects were made with 3DS Max. In 3DS Max it was possible to render with a transparent background which solved the anti-aliasing fringing issue [2]. Apart from a few exceptions, RCT2 graphics do not have an outline.
 
-These exceptions mostly occur for variants of RCT1 objects. It's safe to assume that the files for the original object were opened and rendered with Lightwave to avoid the need for converting them to 3DS Max, and ensuring that the look was the same.
+These exceptions mostly occur for variants of RCT1 objects. It's safe to assume that the files for the original object were opened and rendered with Raydream Studio to avoid the need for converting them to 3DS Max, and ensuring that the look was the same.
 
 A few examples of where this occurs for objects introduced in RCT2:
 - Plinth (Roman floor) from the Classical/Roman Theming. Originates from the floor of the "Roman Temple" object.
