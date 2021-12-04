@@ -1,6 +1,8 @@
 ## Introduction
 
-Understanding the shadows, and thus the lighting conditions of the original game is essential to replicating the style of the original graphics. The expansion packs graphics show what might happen when lighting isn't consistent.
+Understanding the shadows, and thus the lighting conditions of the original game is essential to replicating the style of the original graphics. The expansion packs graphics show what might happen when lighting isn't setup carefully.
+
+Much like with anti-aliasing there's a lot of inconsistency around shadows. Most of these inconsistencies can be traced back to the 3D software used at the time. Most objects for RCT1 were rendered with Raydream Studio whilst 3DS Max was used for most RCT2 renders. But since RCT2 relies on a lot of graphics from RCT1, there're some inconsistencies in the graphics visible.
 
 ## Base Game
 
@@ -8,12 +10,22 @@ A few examples of shadows as they appear in the base game:
 
 ![image](https://user-images.githubusercontent.com/2348094/143770969-a58c0794-b073-4f5e-9f6b-d860eda961dd.png)
 
-* Most scenery pieces appear to have 1 shadow, like the Roman temple and the track piece.
-* Some scenery pieces have 2 shadows like the office block clearly shows on its roof.
+_Graphics with shadows from Raydream Studio_
+
+![image](https://user-images.githubusercontent.com/2348094/144715252-ab4b7e45-c83d-4c0d-b482-d2929f9df487.png)
+
+_Graphics with shadows from 3DS Max_
+
+Shadows from Raydream Studio are hard shadows whereas the shadows from 3DS Max appear to be soft shadows.
+Another notable difference is that some objects rendered with Lightwave appear to have two shadows instead of one. This is possibly due to a technical limitation of not being able to disable shadows on spotlights used to highlight additional detail on larger models.
+
+We can try to deduce the angle of the light that is casting these shadows using some basic geometry:
+
+![image](https://user-images.githubusercontent.com/2348094/144715541-912d8b04-ddb8-42c3-8105-bc148e078066.png)
+
+![image](https://user-images.githubusercontent.com/2348094/144715575-af6714c0-14ec-4e96-891b-3b14936cfdd1.png)\
 
 ![image](https://user-images.githubusercontent.com/2348094/143772026-6ad27dd0-eeef-46f8-9ee2-a2c393e2b965.png)
-
-* Plants do not appear to have shadows for the most part (inconclusive).
 
 ## Expansions
 
