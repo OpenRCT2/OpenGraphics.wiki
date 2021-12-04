@@ -11,6 +11,7 @@
     * References
         * [[Simon Foster Email]]
         * [[The Evolution of Rollercoaster Tycoon]]
+        * [[Trees in LightWave]]
 
 * Object Format Information:
     * [JSON Object Description](OpenRCT2-JSON-Objects)
