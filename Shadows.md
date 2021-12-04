@@ -41,6 +41,28 @@ Based on these distances the shadow would imply a light angle of about 25.43°
 
 Based on these distances the shadow would imply a light angle of about 30°
 
+## Rides
+
+Most flat rides appear to show signs of shadows. 
+
+![image](https://user-images.githubusercontent.com/2348094/144717556-ba9af8dd-0a49-427e-8042-d3d57324d9e2.png)
+
+_The leftmost bench has a shadow of the yellow structure._
+
+![image](https://user-images.githubusercontent.com/2348094/144717585-6fa81959-81ca-4d14-bcae-55b4d520d111.png)
+
+_Peeps do not have shadows._
+
+Harder to see is whether or not ride vehicles have shadows. Upon close inspection signs of shadows can be found on some ride vehicles.
+
+![Evidence](https://user-images.githubusercontent.com/2348094/144717625-004eb61c-e8c0-4e55-9533-ca2b7a4e1d1e.gif)
+
+_You can see a shadow of the restraints moving to the left of the front row restraints._
+
+![image](https://user-images.githubusercontent.com/2348094/144717693-a2c8716e-e3bb-4e5d-853b-036beddb9b12.png)
+
+_At this angle, a shadow of the cabin is expected but not visible._
+
 ## Expansions
 
 The expansion packs are graphically very inconsistent with the base game. Whilst they should not be used as a reference for replicating the style, they still offer a good insight into what might happen when it isn't done within the nostalgic style of the base game.
