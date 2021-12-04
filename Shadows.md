@@ -19,7 +19,7 @@ _Graphics with shadows from Raydream Studio_
 _Graphics with shadows from 3DS Max_
 
 Shadows from Raydream Studio are hard shadows whereas the shadows from 3DS Max appear to be soft shadows.
-Another notable difference is that some objects rendered with Lightwave appear to have two shadows instead of one. This is possibly due to a technical limitation of not being able to disable shadows on spotlights used to highlight additional detail on larger models.
+Another notable difference is that some objects rendered with Raydream Studio appear to have two shadows instead of one. This is possibly due to a technical limitation of not being able to disable shadows on spotlights used to highlight additional detail on larger models.
 
 ## Light Angle
 
