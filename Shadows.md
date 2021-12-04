@@ -23,9 +23,7 @@ We can try to deduce the angle of the light that is casting these shadows using 
 
 ![image](https://user-images.githubusercontent.com/2348094/144715541-912d8b04-ddb8-42c3-8105-bc148e078066.png)
 
-![image](https://user-images.githubusercontent.com/2348094/144715575-af6714c0-14ec-4e96-891b-3b14936cfdd1.png)\
-
-![image](https://user-images.githubusercontent.com/2348094/143772026-6ad27dd0-eeef-46f8-9ee2-a2c393e2b965.png)
+![image](https://user-images.githubusercontent.com/2348094/144715575-af6714c0-14ec-4e96-891b-3b14936cfdd1.png)
 
 ## Expansions
 
