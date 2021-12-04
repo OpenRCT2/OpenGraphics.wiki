@@ -27,19 +27,19 @@ We can try to deduce the angle of the light that is casting these shadows using 
 
 ![image](https://user-images.githubusercontent.com/2348094/144715541-912d8b04-ddb8-42c3-8105-bc148e078066.png)
 
-- view space delta X = 51
-- view space delta Y = 21
-- world space delta Y = 24.249
-
-Based on these distances the shadow would imply a light angle of about 25.43°
-
-![image](https://user-images.githubusercontent.com/2348094/144715575-af6714c0-14ec-4e96-891b-3b14936cfdd1.png)
-
 - delta X = 20
 - delta Y = 10
 - world space delta Y = 11.547
 
 Based on these distances the shadow would imply a light angle of about 30°
+
+![image](https://user-images.githubusercontent.com/2348094/144715575-af6714c0-14ec-4e96-891b-3b14936cfdd1.png)
+
+- view space delta X = 51
+- view space delta Y = 21
+- world space delta Y = 24.249
+
+Based on these distances the shadow would imply a light angle of about 25.43°
 
 ## Expansions
 
