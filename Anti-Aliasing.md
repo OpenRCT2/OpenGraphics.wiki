@@ -36,7 +36,7 @@ Tracks that were added to RCT2 and do not have an outline include:
 Tracks that got new track pieces maintained their outline. Similarly to new scenery object variants in RCT2 of RCT1 objects.
 
 In addition to that, there're some outliers that were available in RCT1 but do not have an outline:
-- Bobsleigh Coaster: The support structure of the track has an outline, but the channel itself doesn't. This is possibly due to the high detail levels of the channel. The channel is made out of small steel tubes with space in between. Anti-aliasing would have filled that space up and caused the track to not be as see-through as it currently is.
+- Bobsleigh Coaster: This track type does not have an outline this is possibly due to the high detail levels of the channel. The channel is made out of small steel tubes with space in between. Anti-aliasing would have filled that space up and caused the track to not be as see-through as it currently is.
 
 ![image](https://user-images.githubusercontent.com/2348094/144498088-c200087f-7674-41b9-a952-3d0d8c1fee9a.png)
 
