@@ -51,7 +51,7 @@ _The leftmost bench has a shadow of the yellow structure._
 
 ![image](https://user-images.githubusercontent.com/2348094/144717585-6fa81959-81ca-4d14-bcae-55b4d520d111.png)
 
-_Peeps do not have shadows but are affected by shadows from the ride._
+_Peeps do not cast shadows but are affected by shadows from the ride._
 
 Harder to see is whether or not ride vehicles have shadows. Upon close inspection signs of shadows can be found on some ride vehicles.
 
