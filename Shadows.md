@@ -27,19 +27,25 @@ We can try to deduce the angle of the light that is casting these shadows using 
 
 ![image](https://user-images.githubusercontent.com/2348094/144715575-af6714c0-14ec-4e96-891b-3b14936cfdd1.png)
 
+RCT1:
 - view space delta X = 51
 - view space delta Y = 21
 - world space delta Y = 24.249
 
-Based on these distances the shadow would imply a light angle of about 25.43°
+Based on these distances the shadow would imply a light angle of about 25.43° for RCT1
 
 ![image](https://user-images.githubusercontent.com/2348094/144715541-912d8b04-ddb8-42c3-8105-bc148e078066.png)
 
+RCT2:
 - delta X = 20
 - delta Y = 10
 - world space delta Y = 11.547
 
-Based on these distances the shadow would imply a light angle of about 30°
+Based on these distances the shadow would imply a light angle of about 30° for RCT2
+
+The light being at a different angle between RCT1 and RCT2 is especially noticeable on round objects:
+
+![image](https://user-images.githubusercontent.com/2348094/162629998-aecc9a1b-c2ee-4db8-bd27-eea00b738b0c.png)
 
 ## Rides
 
