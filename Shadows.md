@@ -69,9 +69,9 @@ _You can see a shadow of the restraints moving to the left of the front row rest
 
 _At this angle, a shadow of the cabin is expected but not visible._
 
-## Expansions
+## RCT2 Expansions
 
-The expansion packs are graphically very inconsistent with the base game. Whilst they should not be used as a reference for replicating the style, they still offer a good insight into what might happen when it isn't done within the nostalgic style of the base game.
+The RCT2 expansion packs are graphically very inconsistent with the base game. Whilst they should not be used as a reference for replicating the style, they still offer a good insight into what might happen when it isn't done within the nostalgic style of the base game.
 
 ![image](https://user-images.githubusercontent.com/2348094/143771143-40418aa4-e56f-4625-b7eb-0505013a8db6.png)
 
