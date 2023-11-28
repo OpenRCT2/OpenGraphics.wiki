@@ -8,6 +8,7 @@
 * [[Research]]
     * [[Anti-Aliasing]]
     * [[Shadows]]
+    * [[Recolors]]
     * References
         * [[Simon Foster Email]]
         * [[The Evolution of Rollercoaster Tycoon]]
