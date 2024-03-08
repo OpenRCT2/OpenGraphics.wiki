@@ -10,10 +10,3 @@ With a little bit of guesswork, you may find that several RCT2 assets have been 
 ![grafik](https://github.com/OpenRCT2/OpenGraphics/assets/45839127/34c6cf53-e454-4e41-a0b3-1b324625dd51)
 
 _The same human model is used for the "Roman Statue" and the "Horseman Statue"._
-
-
-***
-
-![grafik](https://github.com/OpenRCT2/OpenGraphics/assets/45839127/44a75843-569d-456a-a57d-5afc1307ec44)
-
-_The extensions made by Frontier Studios provide several examples. In this case, the dinosaur has made a second appearance as an animated version. And even less obvious examples are possible: Simply inverting a dinosaur foot could have created the giant footprint._
