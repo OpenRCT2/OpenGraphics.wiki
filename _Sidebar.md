@@ -13,6 +13,7 @@
     * References
         * [[Simon Foster Email]]
         * [[The Evolution of Rollercoaster Tycoon]]
+        * [[Graphics up close and personal]]
         * [[Trees in LightWave]]
         
 
